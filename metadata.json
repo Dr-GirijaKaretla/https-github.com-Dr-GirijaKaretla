@@ -1,0 +1,6 @@
+{
+  "name": "UCAT Daily Prep",
+  "description": "Prepare for your UCAT exam with 20 curated daily questions, progress tracking, section analytics, and an integrated diagnostic calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
